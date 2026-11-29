@@ -1,0 +1,6 @@
+.gocache/
+.gotmp/
+bin/
+dist/
+*.log
+.DS_Store
